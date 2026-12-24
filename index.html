@@ -4,11 +4,270 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Keerthi's Creative Developer Portfolio">
   <title>Keerthi | Creative Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, I'm Keerthi 👋</h1>
-  <h2>Creative Developer Portfolio</h2>
-  <p>Welcome to my portfolio website!</p>
+
+  <div class="loader" id="loader">
+    <div class="loader-logo">K<span>.</span></div>
+    <div class="loader-line"></div>
+  </div>
+
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+  <div class="noise"></div>
+
+  <header class="navbar">
+    <a href="#home" class="logo">K<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+
+    <nav id="navMenu">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="#contact" class="nav-button">Let's Talk ↗</a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="status-dot"></span>
+          Open to opportunities
+        </div>
+
+        <p class="eyebrow">HELLO, WORLD! I'M</p>
+
+        <h1>Keerthi<span class="gradient-text">.</span></h1>
+
+        <h2>I build <span id="typingText"></span><span class="typing-cursor">|</span></h2>
+
+        <p class="hero-description">
+          A Computer Science graduate passionate about creating
+          beautiful digital experiences and solving real-world problems
+          through technology.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="primary-button">Explore My Work <span>↗</span></a>
+          <a href="#contact" class="secondary-button">Get In Touch</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/vankelakeerthi03" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="mailto:vankelakeerthi0313@gmail.com">Email ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="profile-card">
+          <div class="profile-top">
+            <span>✦ CREATIVE MIND</span>
+            <span>2026</span>
+          </div>
+
+          <div class="profile-avatar">
+            <span>K</span>
+          </div>
+
+          <h3>Keerthi</h3>
+          <p>Computer Science Graduate</p>
+
+          <div class="profile-tags">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>React</span>
+          </div>
+        </div>
+
+        <div class="floating-icon icon-python">Py</div>
+        <div class="floating-icon icon-code">&lt;/&gt;</div>
+        <div class="floating-icon icon-star">✦</div>
+      </div>
+
+      <a href="#about" class="scroll-indicator">SCROLL TO EXPLORE ↓</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-card reveal">
+        <div class="about-number">01 / ABOUT</div>
+        <h3>Curious mind. Creative thinking. Continuous learning.</h3>
+        <p>
+          I'm Keerthi, a Computer Science and Engineering graduate.
+          I enjoy learning new technologies and building web applications.
+          I have hands-on experience with Python, SQL, JavaScript,
+          HTML, CSS and basic React.
+        </p>
+        <p>
+          My goal is to grow as a developer, improve my technical skills
+          and create meaningful solutions through technology.
+        </p>
+        <a href="#contact" class="text-link">Let's connect <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>My <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Technologies I'm learning and working with.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal"><span>01</span><div class="skill-icon">Py</div><h3>Python</h3><p>Programming</p></div>
+        <div class="skill-card reveal"><span>02</span><div class="skill-icon">SQL</div><h3>SQL</h3><p>Database Management</p></div>
+        <div class="skill-card reveal"><span>03</span><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Web Development</p></div>
+        <div class="skill-card reveal"><span>04</span><div class="skill-icon">R</div><h3>React JS</h3><p>Basic Frontend</p></div>
+        <div class="skill-card reveal"><span>05</span><div class="skill-icon">H5</div><h3>HTML</h3><p>Web Structure</p></div>
+        <div class="skill-card reveal"><span>06</span><div class="skill-icon">C</div><h3>CSS</h3><p>Web Styling</p></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">A glimpse of what I've been building.</p>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-art">
+          <div class="project-symbol">✚</div>
+          <span>01 — FEATURED PROJECT</span>
+          <div class="project-art-title">Med<span>Ease</span></div>
+          <div class="project-art-bottom">Healthcare • Web Application</div>
+        </div>
+
+        <div class="project-info">
+          <p class="eyebrow">FULL STACK DEVELOPMENT</p>
+          <h3>MedEase – Healthcare Platform</h3>
+          <p>
+            A healthcare web application designed to make medicine
+            discovery, shopping and order tracking easier for users.
+          </p>
+
+          <div class="project-tags">
+            <span>Python</span><span>Django</span><span>React</span>
+            <span>JavaScript</span><span>SQL</span>
+          </div>
+
+          <a href="https://github.com/vankelakeerthi03/MedEase"
+             target="_blank" rel="noopener" class="text-link">
+            View Project on GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY JOURNEY</p>
+        <h2>Education & <span class="gradient-text">Experience</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2022 – 2026</span>
+            <h3>B.Tech – Computer Science and Engineering</h3>
+            <p>KLM College of Engineering for Women</p>
+            <p class="timeline-score">78%</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">INTERMEDIATE</span>
+            <h3>Intermediate Education</h3>
+            <p>Andhra Pradesh</p>
+            <p class="timeline-score">70%</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">SSC</span>
+            <h3>Secondary School Education</h3>
+            <p>Andhra Pradesh</p>
+            <p class="timeline-score">98%</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">6 MONTHS</span>
+            <h3>Full Stack Development Internship</h3>
+            <p>SmartBridge Educational Services</p>
+            <p class="timeline-score">240-hour MERN training</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certificates-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">ALWAYS LEARNING</p>
+        <h2>Certifications & <span class="gradient-text">Learning</span></h2>
+      </div>
+
+      <div class="certificate-card reveal">
+        <div class="certificate-icon">✧</div>
+        <div>
+          <h3>Quantum Fundamentals</h3>
+          <p>Qubitech / WISER – Amaravati Quantum Valley</p>
+          <span>4 Weeks • 1 Credit</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card reveal">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Let's create something <span class="gradient-text">amazing.</span></h2>
+        <p>I'm excited to connect, collaborate and explore new opportunities.</p>
+
+        <a href="mailto:vankelakeerthi0313@gmail.com" class="primary-button">
+          Say Hello <span>↗</span>
+        </a>
+
+        <div class="contact-email">vankelakeerthi0313@gmail.com</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">K<span>.</span></a>
+    <p>Designed & built with passion by Keerthi © 2026</p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
+
